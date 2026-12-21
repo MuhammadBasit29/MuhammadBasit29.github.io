@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Basit | AI Engineer & SQA Automation</title>
+  <meta name="description" content="Muhammad Basit: M.S. Computer Science at the University of Central Arkansas. AI agents, ML research, and test automation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <a href="#top" class="brand">
+      <span class="brand-mark">MB</span>
+      <span class="brand-text">
+        <strong>Muhammad Basit</strong>
+        <small>AI Engineering · Test Automation</small>
+      </span>
+    </a>
+    <nav id="nav-links">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact" class="nav-cta">Reach Out</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="theme-toggle" aria-label="Toggle theme">Theme</button>
+      <button id="menu-toggle" aria-label="Open menu">Menu</button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero-text reveal">
+        <span class="badge"><span class="dot"></span> Open to 2027 AI Engineer &amp; SQA roles · Dallas, TX</span>
+        <h1>I build AI systems<br/>and make sure they <span class="accent">actually work.</span></h1>
+        <p class="lead">
+          QA automation and software engineer with 2+ years of experience catching bugs before customers do. I'm now
+          doing an M.S. in Computer Science at the University of Central Arkansas, where I build LLM agent applications
+          and research AI on 5G networks, misinformation and medical imaging.
+        </p>
+        <div class="hero-buttons">
+          <a href="#work" class="btn btn-primary">View Work</a>
+          <a href="assets/resume.pdf" class="btn" target="_blank" rel="noopener">Download Resume</a>
+          <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" class="btn" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <dl class="hero-meta">
+          <div><dt>Currently</dt><dd>Graduate Research Assistant, 5G + AI · M.S. CS @ UCA (4.0 GPA)</dd></div>
+          <div><dt>Experience</dt><dd>2+ yrs QA automation · AI Engineer intern at Sapling AI</dd></div>
+          <div><dt>Focus</dt><dd>LLM agents · NLP · RL · Test automation</dd></div>
+        </dl>
+      </div>
+      <div class="hero-photo reveal">
+        <img src="assets/profile.jpg" alt="Muhammad Basit" onerror="this.parentElement.classList.add('no-photo')" />
+        <span class="photo-fallback">MB</span>
+      </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats reveal">
+      <div><strong>2+ yrs</strong><span>QA automation experience</span></div>
+      <div><strong>140+</strong><span>APIs automated across two teams</span></div>
+      <div><strong>40%</strong><span>less release testing time</span></div>
+      <div><strong>5,000+</strong><span>concurrent users load-tested</span></div>
+    </section>
+
+    <!-- ===== WORK ===== -->
+    <section id="work" class="section">
+      <div class="section-head reveal">
+        <span class="section-num">01</span>
+        <div>
+          <h2>Selected Work</h2>
+          <code class="query">SELECT * FROM projects ORDER BY impact DESC;</code>
+        </div>
+      </div>
+
+      <article class="project reveal">
+        <div class="project-num">01</div>
+        <div class="project-body">
+          <h3><a href="https://multifamily-ai-agent-workforce.vercel.app" target="_blank" rel="noopener">Multifamily AI Agent Workforce ↗</a></h3>
+          <p>
+            A multi-agent "AI workforce" for property management, with specialized agents that handle the leasing and
+            resident tasks a property team deals with every day. I built it end to end: agent design, evaluation,
+            testing and a free-tier deployment (frontend on Vercel, backend on Render).
+          </p>
+          <ul class="tags"><li>LLM Agents</li><li>Multi-agent</li><li>Python</li><li>Vercel</li><li>Render</li></ul>
+          <div class="project-links">
+            <a href="https://multifamily-ai-agent-workforce.vercel.app" target="_blank" rel="noopener">Live demo</a>
+            <a href="https://github.com/MuhammadBasit29/multifamily-ai-agent-workforce" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <a class="project-shot" href="https://github.com/MuhammadBasit29/multifamily-ai-agent-workforce" target="_blank" rel="noopener">
+          <img src="assets/project-agents.png" alt="" onerror="this.remove()" />
+          <span>agents.run()</span>
+        </a>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-num">02</div>
+        <div class="project-body">
+          <h3>Rumor Detection on Twitter: RoBERTa + GNN</h3>
+          <p>
+            A full research pipeline on the PHEME dataset that fuses RoBERTa text features with a graph neural network
+            over reply structure, reaching a macro-F1 of 0.861. I found and fixed a test-set leakage issue, then built a
+            reviewer-response experiment suite. The surprising result: on a clean event subset, RoBERTa alone beat the
+            full fusion model.
+          </p>
+          <ul class="tags"><li>NLP</li><li>RoBERTa</li><li>GNN</li><li>PyTorch</li><li>IEEE paper</li></ul>
+        </div>
+        <div class="project-shot"><span>F1 = 0.861</span></div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-num">03</div>
+        <div class="project-body">
+          <h3>Attacking Reward-Orchestrated 5G Network Slicing</h3>
+          <p>
+            Co-authored research on O-RAN slicing, where a rule-based orchestrator sets the reward weights for a
+            Q-learning agent, monitored by SON. That control channel can be attacked, so we evaluated three attacks
+            against it: Variance Injection, Confused-Deputy and Alert-Threshold Gaming.
+          </p>
+          <ul class="tags"><li>Reinforcement Learning</li><li>O-RAN</li><li>5G</li><li>Adversarial ML</li></ul>
+        </div>
+        <div class="project-shot"><span>Q(s,a) ← r̃</span></div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-num">04</div>
+        <div class="project-body">
+          <h3>Role-Aware Crisis Summarization with DPO</h3>
+          <p>
+            Independent study with Dr. Ademola Adesokan. The model summarizes crisis tweets for different responder
+            roles, and Direct Preference Optimization is trained against a reward designed to hold up under noisy
+            preference signals.
+          </p>
+          <ul class="tags"><li>LLMs</li><li>DPO</li><li>Preference Learning</li><li>Hugging Face</li></ul>
+        </div>
+        <div class="project-shot"><span>π* ∝ π_ref · e^{r/β}</span></div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-num">05</div>
+        <div class="project-body">
+          <h3>Trustworthy VLM for Tuberculosis Screening</h3>
+          <p>
+            A research proposal for a vision-language model that detects TB and assesses its severity from chest X-rays,
+            then verifies its own claims to catch hallucinations before a clinician sees them.
+          </p>
+          <ul class="tags"><li>Vision-Language Models</li><li>Medical Imaging</li><li>Hallucination Detection</li></ul>
+        </div>
+        <div class="project-shot"><span>verify(claim)</span></div>
+      </article>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section id="experience" class="section">
+      <div class="section-head reveal">
+        <span class="section-num">02</span>
+        <div>
+          <h2>Experience &amp; Education</h2>
+          <code class="query">git log --oneline --author="basit"</code>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-date">Feb 2026 – Present</div>
+          <div class="tl-body">
+            <h3>Graduate Research Assistant</h3>
+            <p class="tl-org">University of Central Arkansas · Conway, AR</p>
+            <ul>
+              <li>Studying how AI models manage wireless traffic on 5G networks, using Python scripts on Linux to stress-test the system.</li>
+              <li>Co-writing a research paper on the findings.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-date">Jan 2026 – Mar 2026</div>
+          <div class="tl-body">
+            <h3>AI Engineer Intern</h3>
+            <p class="tl-org">Sapling AI · Dallas, TX</p>
+            <ul>
+              <li>Built a tool that turns a plain-English game idea into a game you can play right away in the browser.</li>
+              <li>Wrote Python services on Google Cloud that automatically test and run the generated game code.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-date">Oct 2025 – Jan 2026</div>
+          <div class="tl-body">
+            <h3>Associate QA Test Automation Engineer</h3>
+            <p class="tl-org">Spursol</p>
+            <ul>
+              <li>Built a Playwright + TypeScript suite from scratch covering 60+ APIs and 250+ user scenarios, which raised test coverage by 35% and cut release testing time by 40%.</li>
+              <li>Connected the tests to ClickUp and Jira so that a failing test opens a ticket with logs attached and assigns it to the right developer.</li>
+              <li>Mocked outside services with Mockito, and ran every code update through the tests in GitHub Actions with Docker.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-date">Jul 2024 – Sep 2025</div>
+          <div class="tl-body">
+            <h3>Associate QA Test Automation Engineer</h3>
+            <p class="tl-org">QBS Co.</p>
+            <ul>
+              <li>Built the company's Java + Rest Assured API testing framework. Other teams adopted it to automate 80+ APIs, which cut regression time in half.</li>
+              <li>Wrote Cucumber/Gherkin BDD scenarios that run in Jenkins, so the whole team could see when a release was ready.</li>
+              <li>Load-tested with 5,000+ simulated users in JMeter and found slowdowns before launch using Grafana and k6.</li>
+              <li>Tested the web admin with Selenium/C# and Android with Appium on real devices, fixed flaky mobile tests, and added Extent screenshot reports.</li>
+              <li>Built an internal Python + AI tool that drafts test cases from ClickUp requirements and Postman specs.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-date">2026 – 2027</div>
+          <div class="tl-body">
+            <h3>M.S. Computer Science · GPA 4.0/4.0</h3>
+            <p class="tl-org">University of Central Arkansas · Conway, AR</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-date">2020 – 2024</div>
+          <div class="tl-body">
+            <h3>B.S. Software Engineering · 2x Dean's Honor Certificate</h3>
+            <p class="tl-org">FAST-NUCES · Karachi, Pakistan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section">
+      <div class="section-head reveal">
+        <span class="section-num">03</span>
+        <div>
+          <h2>Toolkit</h2>
+          <code class="query">pip freeze | grep -i useful</code>
+        </div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <h3>Testing &amp; Automation</h3>
+          <ul class="tags"><li>Playwright</li><li>Selenium</li><li>Rest Assured</li><li>Appium</li><li>Cucumber BDD</li><li>Mockito</li><li>Postman</li><li>JMeter</li><li>k6</li><li>Grafana</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <h3>AI &amp; Data</h3>
+          <ul class="tags"><li>LLMs</li><li>LLM Agents</li><li>RAG</li><li>FastAPI</li><li>PyTorch</li><li>Scikit-learn</li><li>Pandas</li><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Languages &amp; DevOps</h3>
+          <ul class="tags"><li>Python</li><li>TypeScript</li><li>Java</li><li>C#</li><li>SQL</li><li>Docker</li><li>GitHub Actions</li><li>Jenkins</li><li>GCP</li><li>Linux</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact reveal">
+      <span class="section-num">04</span>
+      <h2>Let's build something that works.</h2>
+      <p>Open to AI Engineer and SQA Automation roles, hybrid or onsite, Dallas preferred.</p>
+      <a class="email" href="mailto:bstmustafa@gmail.com">bstmustafa@gmail.com</a>
+      <div class="contact-links">
+        <a href="https://github.com/MuhammadBasit29" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/muhammadbasit29" target="_blank" rel="noopener">X</a>
+        <a href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Muhammad Basit · Built with HTML, CSS, JavaScript &amp; GitHub Pages</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
